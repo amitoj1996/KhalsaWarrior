@@ -1,0 +1,30 @@
+# Unreal Engine 5 Gitignore
+
+# Binaries and build files
+Binaries/
+Build/
+Saved/
+Intermediate/
+DerivedDataCache/
+.vscode/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.xcodeproj
+*.xcworkspace
+
+# Plugins
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Local configuration
+Config/User*.ini
+Config/Local*.ini
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
